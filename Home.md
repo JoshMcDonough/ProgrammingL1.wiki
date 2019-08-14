@@ -14,7 +14,7 @@
 * When the player loses a life they will be sent back to the start of the level they are currently on.
 
 **Cars Function**
-* I need to draw a square. To do this i will use a colour rect to do the X, Y, Width & Height.
+* I need to draw a square. To do this i will use a colour rect to do the X, Y, Width, Height & Colour.
 * The cars need to move over the road.
 * I need top make sure the cars move to the other side and disappear.
 * The cars need to continuously move over the road only.
@@ -22,4 +22,5 @@
 
 **Player Move**
 * I need some movement key to move all directions.
+* Colour rect needs to create a square for the player making sure to do the X, Y, Width, Height & Colour.
  
