@@ -13,11 +13,13 @@
 * If hit by  a car the player will lose a life.
 * When the player loses a life they will be sent back to the start of the level they are currently on.
 
-**What I need to do**
-* I need some movement key to move all directions.
+**Cars Function**
 * I need to draw a square. To do this i will use a colour rect to do the X, Y, Width & Height.
 * The cars need to move over the road.
 * I need top make sure the cars move to the other side and disappear.
 * The cars need to continuously move over the road only.
 * I need to make it that when the cars touch the player the player is sent back to the start and loses a life.
+
+**Player Move**
+* I need some movement key to move all directions.
  
