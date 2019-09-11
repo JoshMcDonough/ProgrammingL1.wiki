@@ -10,6 +10,7 @@
 **Game Rules**
 * The sprite will be unable to go through the left or right side.
 * The player will have 3 lives, before game over.
+* On hard mode the player will have one life.
 * If hit by  a car the player will lose a life.
 * When the player loses a life they will be sent back to the start of the level they are currently on.
 
