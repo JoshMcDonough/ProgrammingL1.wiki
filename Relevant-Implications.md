@@ -1,4 +1,4 @@
-**Describe 2 relevant implications** 
+# Describe 2 relevant implications
 
 Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity.   
 
@@ -6,7 +6,7 @@ End User Considerations= End User considerations is considering how the user wil
 
  
 
-**explaining relevant implications **
+# explaining relevant implications 
 
  
 
@@ -16,7 +16,7 @@ End User Considerations = This is to ensure that we have made it easy for the us
 
   
 
-**Addressing 2 relevant implications **
+# Addressing 2 relevant implications 
 
 Functionality = I provided and written instructions alongside the gameCanvas so users know the keys and the goal of the game. I also tested the stage of the game to ensure all bugs were fixed by the time the game was completed. 
 
@@ -25,7 +25,7 @@ End User Considerations= I made sure that the program was easy to play. This mad
 
  
 
-**discussing how the information from planning, testing and trialling of components assisted in the development of a high-quality outcome. **
+# discussing how the information from planning, testing and trialling of components assisted in the development of a high-quality outcome
 
  
 
