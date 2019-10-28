@@ -1,0 +1,13 @@
+# Describe
+**Functionality-**
+Functionality is making sure that the program functions correctly and consistently without bugs or errors.
+
+**End User Considerations-**
+End User considerations is considering how the user will use your product. How they physically interact with your product.
+# Addressing
+**Functionality-**
+I tested every stage to make sure that every stage of the game was free of bugs before the game was completed.
+
+**End User Considerations-**
+I made sure that the program was playable to 
+
