@@ -9,16 +9,16 @@ gameRun = true // this is for running game and game over
 
 **Array**  
 
-Enemies (old multiple objects for enemy info) 
+cars (old multiple objects for car info) 
 
  
 
 **Object**   
 
-enemyXpos,enemyYpos, 
+carXpos, carYpos, 
 
-ENEMY_SIZE (const)
-enemyXspeed ,enemyYspeed, minSpeed, MaxSpeed
+CAR_SIZE (const)
+carXspeed , carYspeed, minSpeed, MaxSpeed
 
  
 
@@ -52,7 +52,7 @@ Then change playerXpos by playerXspeed
 
  
 
-makeEnemy 
+makeCar 
 
 // get all enemy variables 
 
@@ -62,17 +62,17 @@ makeEnemy
 
  
 
-drawEnemies 
+drawCar 
 
-//forEach loop through enemies array and draw using drawImg function 
+//forEach loop through cars array and draw using drawImg function 
 
  
 
 moveEnemies  
 
-//forEach loop through enemies array moving changing x and y pos 
+//forEach loop through cars array moving changing x and y pos 
 
-// if enemy is out of bottom edge of canvas then move back to top and move down the screen again  
+// if car is out of bottom edge of canvas then move back to top and move down the screen again  
 
 // if touching player then set gamerun to false 
 
