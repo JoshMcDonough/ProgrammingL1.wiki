@@ -9,5 +9,5 @@ End User considerations is considering how the user will use your product. How t
 I tested every stage to make sure that every stage of the game was free of bugs before the game was completed.
 
 **End User Considerations-**
-I made sure that the program was playable to 
+I made sure that the program was easy to play. This made it easy for the user to get into the game and understand 
 
