@@ -20,7 +20,7 @@ CAR_SIZE (const)
 carXspeed , carYspeed, minSpeed, MaxSpeed
 
  
-# **Events **
+# Events
 
 Keydown // runs keyPressed function  
 
