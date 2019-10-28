@@ -12,3 +12,7 @@
 
 **Lives and Level Variables-**
 * level, lives
+
+**More Variables-**
+* cars, totalCars
+* gameRun, name, pass
