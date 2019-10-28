@@ -1,5 +1,4 @@
-# **Variables**
-Variables  
+# **Variables** 
 
 playerXpos, playerYpos, PLAYER_SIZE(Const) 
 
@@ -7,13 +6,13 @@ playerXspeed, playerYspeed
 
 gameRun = true // this is for running game and game over 
 
-**Array**  
+# **Array**  
 
 cars (old multiple objects for car info) 
 
  
 
-**Object**   
+# **Object**   
 
 carXpos, carYpos, 
 
@@ -21,8 +20,7 @@ CAR_SIZE (const)
 carXspeed , carYspeed, minSpeed, MaxSpeed
 
  
-
-Events 
+# **Events **
 
 Keydown // runs keyPressed function  
 
@@ -30,7 +28,7 @@ Keyup // runs keyPressed function
 
  
 
-Functions  
+# **Functions**  
 
 Mainloop // runs 60times per second basic runs game 
 
