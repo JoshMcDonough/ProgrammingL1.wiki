@@ -6,6 +6,15 @@ playerXspeed, playerYspeed
 
 gameRun = true // this is for running game and game over 
 
+leftKeyPressed = false
+rightKeyPressed = false
+upKeyPressed = false
+downKeyPressed = false
+startingPos = true
+
+lives, level
+
+
 # **Array**  
 
 cars (old multiple objects for car info) 
